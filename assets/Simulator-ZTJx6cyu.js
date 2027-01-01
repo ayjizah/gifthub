@@ -1,0 +1,1 @@
+import{j as r}from"./index-z42XJ7I1.js";import t from"./Generate-DeV-dUQ7.js";import"./pay-CPpvoOe_.js";import"./RecipientStage-DLeg-pc_.js";function u(){return r.jsx(t,{simulator:!0})}export{u as default};
