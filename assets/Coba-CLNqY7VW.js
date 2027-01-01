@@ -1,0 +1,1 @@
+import{j as r}from"./index-CKDb_02i.js";import t from"./Generate-BjTizF-b.js";import"./pay-CHCSRhtV.js";import"./RecipientStage-B-S25HLJ.js";function a(){return r.jsx(t,{simulator:!0})}export{a as default};
