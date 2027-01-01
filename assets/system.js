@@ -80,9 +80,13 @@ function nav() {
     document.body.classList.toggle('nav-locked', open);
     if (toggle) { toggle.setAttribute('aria-expanded', String(open)); toggle.innerHTML = open ? cross : bars; }
   };
-  toggle?.addEventListener('click', () => setOpen(!nav.classList.contains('is-open')));
+  // init runs again on every route while React keeps this header, so each part is wired once;
+  // a second click listener would close the menu in the same tap that opened it
+  const fresh = el => !!el && !el.dataset.wired && (el.dataset.wired = '1');
+  const first = fresh(nav);
+  if (fresh(toggle)) toggle.addEventListener('click', () => setOpen(!nav.classList.contains('is-open')));
   nav.querySelectorAll('.nav__item').forEach(item => {
-    if (!item.querySelector('.nav__menu')) return;
+    if (!item.querySelector('.nav__menu') || !fresh(item)) return;
     let btn = item.querySelector('.nav__expand');
     if (!btn) {
       btn = document.createElement('button');
@@ -92,7 +96,7 @@ function nav() {
       item.querySelector('.nav__link').after(btn);
     }
     const label = item.querySelector('.nav__link')?.textContent.trim() || 'section';
-    btn.setAttribute('aria-label', `Show ${label} links`);
+    btn.setAttribute('aria-label', `Buka menu ${label}`);
     btn.setAttribute('aria-expanded', 'false');
     btn.addEventListener('click', () => {
       const open = !item.classList.contains('is-expanded');
@@ -100,6 +104,7 @@ function nav() {
       btn.setAttribute('aria-expanded', String(open));
     });
   });
+  if (!first) return;
   document.addEventListener('keydown', e => {
     if (e.key !== 'Escape') return;
     if (nav.classList.contains('is-open')) { setOpen(false); toggle?.focus(); return; }
