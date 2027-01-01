@@ -49,8 +49,7 @@ html:not([data-motion="off"]) .btn:active { transform: translateY(1px) scale(.98
    click; pointer only. The text-link secondary (arrow and block looks) keeps its underline and does not step.
    Reduced motion keeps the colour change only (see the end of this file). */
 @media (hover: hover) and (pointer: fine) {
-  html:not([data-motion="off"]) .btn:hover { transform: translateY(-1px); }
-  html:not([data-motion="off"]) .btn--xl:hover { transform: translateY(-2px); }
+  html:not([data-motion="off"]) .btn:hover { box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--ink) 12%, transparent); }
   html:not([data-motion="off"]):is([data-buttons="arrow"], [data-buttons="block"]) .btn--secondary:hover { transform: none; }
   html:not([data-motion="off"]) .btn:active { transform: translateY(1px) scale(.985); }
   html:not([data-motion="off"]):is([data-buttons="arrow"], [data-buttons="block"]) .btn--secondary:active { transform: scale(.985); }
@@ -160,7 +159,6 @@ html:not([data-motion="off"]) .card:not(.card--open, .card--plan) {
 html:not([data-motion="off"]) .card--open > .panel { transition: transform var(--m-out) var(--m-ease), box-shadow var(--m-out) var(--m-ease); }
 @media (hover: hover) and (pointer: fine) {
   html:not([data-motion="off"]) .card:not(.card--open, .card--plan, .m-nolift):hover {
-    transform: translateY(var(--m-lift));
     border-color: color-mix(in oklab, var(--ink) 16%, transparent);
     /* the shadow is deeper on a dark card (its lightness l): about .2 on white, .64 on near-black */
     box-shadow: inset 0 1px 0 var(--c-hi, transparent), 0 1px 2px rgb(0 0 0 / .06),
