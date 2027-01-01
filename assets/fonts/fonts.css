@@ -1,6 +1,6 @@
 /* Self-hosted brand fonts, latin subset. Licences: OFL-*.txt beside the files. */
-@font-face { font-family: "Young Serif"; src: url("young-serif.woff2") format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Plus Jakarta Sans"; src: url("plus-jakarta-sans.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
-@font-face { font-family: "Borel"; src: url("borel.woff2") format("woff2"); font-weight: 400; font-display: swap; }
-/* Fraunces cut down to the letters of the wordmark and the mark */
-@font-face { font-family: "Gifthub Wordmark"; src: url("gifthub-wordmark.woff2") format("woff2"); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("fraunces.woff2") format("woff2"); font-weight: 500 600; font-display: swap; }
+@font-face { font-family: "Manrope"; src: url("manrope.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+/* System faces sized like the brand faces, so the swap barely moves the line */
+@font-face { font-family: "Fraunces Fallback"; src: local("Georgia"); size-adjust: 99.8%; ascent-override: 98%; descent-override: 25.6%; line-gap-override: 0%; }
+@font-face { font-family: "Manrope Fallback"; src: local("Arial"); size-adjust: 100.9%; ascent-override: 105.6%; descent-override: 29.7%; line-gap-override: 0%; }
