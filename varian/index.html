@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>GiftHub — tiga varian tampilan</title>
+<style>
+:root{--ink:#101f52;--cobalt:#123B78;--paper:#FFFDF5;--cream:#fdf8ea;--line:#dfe6f3;--muted:#5b6480}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:36px 20px 56px}
+.kicker{display:inline-block;background:#FFE169;color:var(--ink);font-weight:700;font-size:12px;letter-spacing:.06em;padding:4px 10px;border-radius:999px;text-transform:uppercase}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:14px 0 8px;color:var(--cobalt)}
+.lead{max-width:70ch;color:var(--muted);margin:0 0 28px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 10px 28px rgba(18,59,120,.07)}
+.tag{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+h2{margin:0;font-size:22px;color:var(--cobalt)}
+.card p{margin:0;font-size:14px;color:#2c3556}
+ul{margin:6px 0 0;padding-left:18px;font-size:14px;color:#2c3556}li{margin:2px 0}
+.account{font-size:13px;background:#eef3fb;border-radius:10px;padding:8px 10px;color:var(--cobalt)}
+.account code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.open{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--cobalt);color:#fff;text-decoration:none;font-weight:700;padding:11px 16px;border-radius:999px}
+.open:hover{filter:brightness(1.08)}
+.url{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--muted);word-break:break-all}
+.note{margin-top:30px;font-size:13px;color:var(--muted)}
+.note a{color:var(--cobalt)}
+</style></head>
+<body><div class="wrap">
+<span class="kicker">GiftHub</span>
+<h1>GiftHub — tiga varian tampilan</h1>
+<p class="lead">Satu situs untuk melihat GiftHub dari tiga sisi: situs publik, CMS admin, dan dashboard seller. Setiap halaman juga menampilkan pilihan varian di header.</p>
+<div class="grid">
+<section class="card">
+<span class="tag">Varian 1</span>
+<h2>Web staging</h2>
+<p>Situs publik GiftHub seperti yang dilihat pembeli dan seller: landing page, katalog, halaman toko dan produk, artikel, GiftHub Card (/generate), Event Simulator (/simulator), halaman kampanye (/founding, /jualan), serta halaman legal dan bantuan.</p>
+<ul><li>Beranda & katalog hadiah</li><li>Artikel, bantuan, legal, halaman kampanye</li><li>/generate (kartu) dan /simulator (acara)</li><li>Tidak perlu masuk untuk melihat</li></ul>
+<span class="url">https://ayjizah.github.io/gifthub/</span>
+<a class="open" href="/gifthub/">Buka Web staging →</a>
+</section>
+<section class="card">
+<span class="tag">Varian 2</span>
+<h2>CMS admin dev</h2>
+<p>Area admin CMS untuk tim GiftHub: dashboard, performa operator, prospek & lead masuk, halaman kampanye, acara offline & QR, toko demo, referral & KOL, verifikasi seller, toko & paket (Founding 20), user & RBAC, iklan, konten & legal, artikel AI, bug report, chat CS, log sistem, dan pengaturan platform.</p>
+<ul><li>Menu CMS lengkap (super admin)</li><li>Toko, paket & Founding, referral, lead, acara/QR, toko demo</li><li>Konten, legal, artikel AI, iklan, pengaturan</li><li>Perlu masuk sebagai admin platform</li></ul>
+<span class="url">https://ayjizah.github.io/gifthub/admin</span>
+<a class="open" href="/gifthub/admin">Buka CMS admin dev →</a>
+</section>
+<section class="card">
+<span class="tag">Varian 3</span>
+<h2>CMS admin seller</h2>
+<p>Dashboard seller Toko Demo Gifthub: ringkasan toko, produk & HPP, pesanan, CRM & follow-up, keuangan, artikel AI, traffic & integrasi, referral, iklan, pengaturan toko, dan verifikasi.</p>
+<ul><li>Produk & HPP, pesanan, keuangan</li><li>CRM, artikel AI, marketing, referral</li><li>Pengaturan toko, verifikasi, tim</li><li>Perlu masuk sebagai seller terverifikasi</li></ul>
+<span class="url">https://ayjizah.github.io/gifthub/seller</span>
+<a class="open" href="/gifthub/seller">Buka CMS admin seller →</a>
+</section>
+</div>
+<p class="note">Situs publik ada di <a href="/gifthub/">https://ayjizah.github.io/gifthub/</a>, CMS admin di <a href="/gifthub/admin">/gifthub/admin</a>, dan dashboard seller di <a href="/gifthub/seller">/gifthub/seller</a>. Halaman admin dan seller meminta masuk dengan akun GiftHub Anda.</p>
+</div></body></html>
