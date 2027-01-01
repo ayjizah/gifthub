@@ -1,0 +1,1 @@
+const n={awaiting_card:"Menunggu kartu",ready:"Siap dicetak",printed:"Sudah dicetak"},e=()=>`${window.location.origin}${"/gifthub/".replace(/\/?$/,"/")}`,i=(t,a)=>`${e()}kartu/${t}${a?`?qr=${encodeURIComponent(a)}`:""}`;export{n as Q,i as c};
