@@ -3,24 +3,36 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <meta name="robots" content="noindex, nofollow" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>GiftHub: marketplace hadiah lokal untuk banyak alamat</title>
-    <meta name="description" content="Hampers, bunga, kue, dan kado korporat dari seller Indonesia terverifikasi. Satu pesanan dikirim ke banyak penerima sekaligus dengan kartu ucapan pribadi." />
+    <title>GiftHub — Marketplace Hadiah Lokal, Kirim ke Banyak Alamat</title>
+    <meta name="description" content="GiftHub adalah marketplace hadiah lokal: hampers, bunga, kue, kerajinan, dan kado korporat dari seller Indonesia terverifikasi. Satu checkout untuk 1 hingga ratusan penerima, lengkap dengan kartu ucapan pribadi." />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+    <meta name="author" content="GiftHub" />
+    <meta name="application-name" content="GiftHub" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="GiftHub: marketplace hadiah lokal untuk banyak alamat" />
-    <meta property="og:description" content="Hampers, bunga, kue, dan kado korporat dari seller Indonesia terverifikasi, kirim ke banyak penerima sekaligus." />
+    <meta property="og:site_name" content="GiftHub" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" content="GiftHub — Marketplace Hadiah Lokal, Kirim ke Banyak Alamat" />
+    <meta property="og:description" content="GiftHub adalah marketplace hadiah lokal: hampers, bunga, kue, kerajinan, dan kado korporat dari seller Indonesia terverifikasi. Satu checkout untuk 1 hingga ratusan penerima, lengkap dengan kartu ucapan pribadi." />
+    <meta property="og:url" content="/" />
     <meta property="og:image" content="/share.jpg" />
+    <meta property="og:image:alt" content="GiftHub — marketplace hadiah lokal untuk banyak alamat" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="GiftHub — Marketplace Hadiah Lokal, Kirim ke Banyak Alamat" />
+    <meta name="twitter:description" content="Hampers, bunga, kue, dan kado korporat dari seller Indonesia terverifikasi, kirim ke banyak penerima sekaligus dengan kartu ucapan pribadi." />
+    <meta name="twitter:image" content="/share.jpg" />
     <link rel="icon" href="/gifthub/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/gifthub/favicon-48.png" sizes="48x48" type="image/png" />
     <link rel="apple-touch-icon" href="/gifthub/apple-touch-icon.png" />
     <link rel="manifest" href="/gifthub/manifest.webmanifest" />
     <meta name="theme-color" content="#fffdf5" />
-    
-    <link rel="alternate" hreflang="id" href="/" />
-    <link rel="alternate" hreflang="en" href="/?lang=en" />
-    <link rel="alternate" hreflang="x-default" href="/" />
+    <link rel="canonical" href="/" data-seo="canonical" />
+    <link rel="alternate" hreflang="id" href="/" data-seo="hreflang-id" />
+    <link rel="alternate" hreflang="en" href="/?lang=en" data-seo="hreflang-en" />
+    <link rel="alternate" hreflang="x-default" href="/" data-seo="hreflang-x" />
+    <link rel="sitemap" type="application/xml" href="/gifthub/sitemap.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Artikel GiftHub" href="/feed.xml" />
     <meta name="site-kind" content="other" />
     <meta name="page-type" content="product" />
     <link rel="preload" href="/gifthub/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin />
@@ -76,13 +88,46 @@
       /* 320 wide: the bar keeps the name and the menu button; the main action is the hero's, right under it */
       @media (max-width: 359px) { .nav:not(.is-open) .nav__actions { display: none; } .nav:not(.is-open) .nav__toggle { margin-left: auto; } }
     </style>
+    <script type="application/ld+json" id="gh-site-jsonld">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "/#organization",
+            "name": "GiftHub",
+            "alternateName": ["Gifthub", "GiftHub Indonesia"],
+            "url": "/",
+            "logo": { "@type": "ImageObject", "url": "/favicon.svg" },
+            "image": "/share.jpg",
+            "description": "Marketplace hadiah lokal Indonesia: hampers, bunga, kue, kerajinan, dan kado korporat dari seller terverifikasi, dikirim ke satu atau banyak alamat dengan kartu ucapan pribadi.",
+            "areaServed": { "@type": "Country", "name": "Indonesia" },
+            "knowsLanguage": ["id-ID", "en"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "/#website",
+            "name": "GiftHub",
+            "alternateName": "Gifthub",
+            "url": "/",
+            "inLanguage": ["id-ID", "en"],
+            "publisher": { "@id": "/#organization" },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": { "@type": "EntryPoint", "urlTemplate": "/?q={search_term_string}#katalog" },
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      }
+    </script>
     <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
     <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
     <link rel="modulepreload" href="/gifthub/assets/moments/moments.js" />
     <link rel="modulepreload" href="/gifthub/assets/moments/lib.js" />
     <link rel="modulepreload" href="/gifthub/assets/moments/picture-develops/moment.js" />
-    <script type="module" crossorigin src="/gifthub/assets/index-DGJvSWrI.js"></script>
-    <link rel="stylesheet" crossorigin href="/gifthub/assets/index-BFh2-fcm.css">
+    <script type="module" crossorigin src="/gifthub/assets/index-h16Ra6gd.js"></script>
+    <link rel="stylesheet" crossorigin href="/gifthub/assets/index-BmikdjyU.css">
   </head>
   <body>
     <!-- type: product

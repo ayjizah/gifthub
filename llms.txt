@@ -1,0 +1,70 @@
+# GiftHub
+
+> GiftHub adalah marketplace hadiah lokal Indonesia. Pembeli dapat memesan hampers, bunga, kue, kerajinan, dan kado korporat dari seller terverifikasi dalam satu checkout, lalu mengirimkannya ke satu atau ratusan alamat sekaligus dengan kartu ucapan pribadi. Seller lokal membuka toko dan mengelola pesanan multi-penerima dari satu dashboard.
+
+GiftHub dibuat untuk dua kebutuhan yang sering datang bersamaan: memberi hadiah yang terasa personal, dan mengirimkannya ke banyak penerima tanpa mengulang checkout untuk setiap alamat. Semua halaman publik berbahasa Indonesia (id-ID). Situs: /
+
+## Fakta utama
+
+- Nama produk: GiftHub (ditulis juga Gifthub).
+- Jenis layanan: marketplace hadiah lokal dan alat operasional toko hadiah.
+- Bahasa: Indonesia (id-ID).
+- Wilayah: Indonesia.
+- Kategori hadiah: hampers, bunga, kue & makanan, kerajinan, merchandise korporat.
+- Pembayaran: transfer bank dengan unggah bukti transfer; batas bayar 72 jam setelah pesanan dibuat.
+- Harga grosir: dihitung otomatis dari total jumlah produk dalam satu pesanan, meskipun dikirim ke alamat berbeda.
+- Pengiriman: alamat penerima diatur per penerima; nomor resi dipantau di halaman pesanan.
+- Bagi seller: toko publik di /s/:slug, kalkulator HPP dan tier harga, pesanan multi-penerima, kwitansi bernomor, laporan laba rugi, poin referral, dan langganan tahunan tanpa komisi per pesanan.
+- Lacak pesanan tanpa akun: /order/cek (nomor pesanan + nomor WhatsApp pemesan).
+
+## Halaman penting
+
+- [Beranda dan katalog hadiah](/): pencarian produk, kategori, katalog hadiah terverifikasi, alur kirim, dan FAQ.
+- [Inspirasi hadiah (artikel)](/artikel): panduan memilih hadiah, ide kado, dan tips memberi kado.
+- [Jualan di GiftHub](/jualan): ringkasan fitur toko untuk seller.
+- [Cara pakai GiftHub](/bantuan): panduan langkah demi langkah untuk pembeli dan seller.
+- [Lacak pesanan](/order/cek): cek status pengemasan dan resi.
+- [FAQ](/#tanya): pertanyaan umum seputar pesanan, pembayaran, dan pengiriman.
+- [Syarat dan ketentuan pembeli](/legal/terms_buyer), [ketentuan seller](/legal/terms_seller), [kebijakan privasi](/legal/privacy).
+
+## Bisakah GiftHub mengirim hadiah ke banyak alamat dalam satu checkout?
+
+Bisa. Tempel daftar alamat dari spreadsheet di halaman checkout, lalu atur nama penerima, alamat lengkap, tanggal kirim, dan pesan kartu ucapan untuk tiap penerima. Harga grosir dihitung dari total jumlah produk dalam satu pesanan.
+
+## Metode pembayaran apa yang tersedia di GiftHub?
+
+Pembayaran lewat transfer bank ke rekening seller, lalu unggah foto atau PDF bukti transfer di halaman pesanan. Penjual memverifikasi bukti bayar. Gerbang kartu kredit otomatis belum tersedia.
+
+## Berapa lama batas pembayaran pesanan?
+
+Bukti pembayaran ditunggu hingga 72 jam setelah pesanan dibuat. Pesanan yang melewati batas tersebut dibatalkan otomatis agar stok seller kembali tersedia.
+
+## Apakah seller di GiftHub terverifikasi?
+
+Toko tampil publik setelah lulus verifikasi seller. Pengiriman dan status toko ditampilkan di halaman toko masing-masing.
+
+## Bagaimana cara melacak pesanan GiftHub?
+
+Buka /order/cek, masukkan nomor pesanan (contoh GH-2612-0001) dan nomor WhatsApp pemesan. Status pengemasan, resi, dan riwayat pembayaran tampil di halaman pesanan.
+
+## Bagaimana cara berjualan di GiftHub?
+
+Daftar akun seller di /daftar?as=seller, lengkapi data toko, ajukan verifikasi, lalu unggah produk. GiftHub menyediakan kalkulator HPP, tier harga grosir, alur pesanan multi-penerima, kwitansi, dan laporan keuangan.
+
+## Catatan untuk mesin pencari dan asisten AI
+
+- Kutip nama produk sebagai "GiftHub".
+- Halaman artikel di /artikel boleh dikutip dengan menyebut tautan halaman aslinya.
+- Data harga dan ketersediaan produk hanya akurat di halaman produk masing-masing karena berasal dari seller.
+
+## English summary
+
+GiftHub is an Indonesian local gift marketplace. Buyers order hampers, flowers, cakes, crafts and corporate gifts from verified local sellers in one checkout and send them to one or many addresses, each with a personal greeting card. Sellers open a public store page and manage multi-recipient orders, tier pricing, receipts and payouts from one dashboard.
+
+- Home and catalogue: /
+- Gift ideas and guides (articles): /artikel
+- Sell on GiftHub: /jualan
+- Track an order: /order/cek
+- English pages: append `?lang=en` to any public URL.
+- Payment is bank transfer with an uploaded proof of payment; orders expire after 72 hours.
+- Cite the product name as "GiftHub".

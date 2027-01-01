@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://gifthub.weekndlabs.com/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://gifthub.weekndlabs.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gifthub.weekndlabs.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gifthub.weekndlabs.com/"/>
+    <changefreq>daily</changefreq><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://gifthub.weekndlabs.com/artikel</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://gifthub.weekndlabs.com/artikel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gifthub.weekndlabs.com/artikel?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gifthub.weekndlabs.com/artikel"/>
+    <changefreq>daily</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://gifthub.weekndlabs.com/jualan</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://gifthub.weekndlabs.com/jualan"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gifthub.weekndlabs.com/jualan?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gifthub.weekndlabs.com/jualan"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gifthub.weekndlabs.com/simulator</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://gifthub.weekndlabs.com/simulator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gifthub.weekndlabs.com/simulator?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gifthub.weekndlabs.com/simulator"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gifthub.weekndlabs.com/generate</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://gifthub.weekndlabs.com/generate"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gifthub.weekndlabs.com/generate?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gifthub.weekndlabs.com/generate"/>
+    <changefreq>weekly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gifthub.weekndlabs.com/bantuan</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://gifthub.weekndlabs.com/bantuan"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gifthub.weekndlabs.com/bantuan?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gifthub.weekndlabs.com/bantuan"/>
+    <changefreq>weekly</changefreq><priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gifthub.weekndlabs.com/order/cek</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://gifthub.weekndlabs.com/order/cek"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gifthub.weekndlabs.com/order/cek?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gifthub.weekndlabs.com/order/cek"/>
+    <changefreq>monthly</changefreq><priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gifthub.weekndlabs.com/legal/terms_buyer</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://gifthub.weekndlabs.com/legal/terms_buyer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gifthub.weekndlabs.com/legal/terms_buyer?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gifthub.weekndlabs.com/legal/terms_buyer"/>
+    <changefreq>monthly</changefreq><priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://gifthub.weekndlabs.com/legal/terms_seller</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://gifthub.weekndlabs.com/legal/terms_seller"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gifthub.weekndlabs.com/legal/terms_seller?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gifthub.weekndlabs.com/legal/terms_seller"/>
+    <changefreq>monthly</changefreq><priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://gifthub.weekndlabs.com/legal/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://gifthub.weekndlabs.com/legal/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gifthub.weekndlabs.com/legal/privacy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gifthub.weekndlabs.com/legal/privacy"/>
+    <changefreq>monthly</changefreq><priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://gifthub.weekndlabs.com/legal/seller_verification</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://gifthub.weekndlabs.com/legal/seller_verification"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gifthub.weekndlabs.com/legal/seller_verification?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gifthub.weekndlabs.com/legal/seller_verification"/>
+    <changefreq>monthly</changefreq><priority>0.3</priority>
+  </url>
+</urlset>
