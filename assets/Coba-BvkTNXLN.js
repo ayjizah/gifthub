@@ -1,0 +1,1 @@
+import{j as r}from"./index-BTEXHnae.js";import t from"./Generate-jwaZVWjM.js";import"./pay-BxzGIYZO.js";import"./RecipientStage-Cy6Bu2It.js";function a(){return r.jsx(t,{simulator:!0})}export{a as default};
