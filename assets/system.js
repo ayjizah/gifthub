@@ -104,7 +104,7 @@ function nav() {
       btn.setAttribute('aria-expanded', String(open));
     });
   });
-  if (!first) return;
+  if (!first) { setOpen(nav.classList.contains('is-open')); return; }
   document.addEventListener('keydown', e => {
     if (e.key !== 'Escape') return;
     if (nav.classList.contains('is-open')) { setOpen(false); toggle?.focus(); return; }

@@ -987,8 +987,8 @@ html[data-tone="dark"] .footer--dark {
 .credits { flex-basis: 100%; font-size: var(--t-label); color: var(--muted); }
 .credits > summary { display: inline; cursor: pointer; list-style: none; }
 .credits > summary::-webkit-details-marker { display: none; }
-.credits > summary::after { content: "Credits"; margin-left: var(--s-2); color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
-.credits[open] > summary::after { content: "Hide"; }
+.credits > summary::after { content: "Lihat"; margin-left: var(--s-2); color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+.credits[open] > summary::after { content: "Tutup"; }
 .credits > :not(summary) { margin-top: var(--s-2); max-width: 110ch; }
 .credits a { text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
 

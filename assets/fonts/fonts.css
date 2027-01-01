@@ -4,3 +4,7 @@
 /* System faces sized like the brand faces, so the swap barely moves the line */
 @font-face { font-family: "Fraunces Fallback"; src: local("Georgia"); size-adjust: 99.8%; ascent-override: 98%; descent-override: 25.6%; line-gap-override: 0%; }
 @font-face { font-family: "Manrope Fallback"; src: local("Arial"); size-adjust: 100.9%; ascent-override: 105.6%; descent-override: 29.7%; line-gap-override: 0%; }
+
+/* the card studio still asks for the previous brand faces by name; they resolve to the 2027 pair */
+@font-face { font-family: "Young Serif"; src: url('/assets/fonts/fraunces.woff2') format('woff2'); font-weight: 400 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url('/assets/fonts/manrope.woff2') format('woff2'); font-weight: 400 700; font-style: normal; font-display: swap; }
